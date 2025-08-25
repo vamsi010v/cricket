@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="cricketboards.css">
+</head>
+<body class="bd1">
+    <div class="div1">
+        <div class="divhead1">
+            Cricket Boards
+        </div>
+    </div>
+    <div class="minidivcontainer">
+<div class="minidiv1" 
+     data-single="gatewayind.html" 
+     data-double="https://en.wikipedia.org/wiki/Board_of_Control_for_Cricket_in_India">
+  <img class="india" src="bcci.jpg">
+  <div class="no1">01</div>
+</div>
+
+<!-- England -->
+<div class="minidiv2" 
+     data-single="https://www.ecb.co.uk/" 
+     data-double="https://en.wikipedia.org/wiki/England_and_Wales_Cricket_Board">
+  <img class="england" src="ecb.png">
+  <div class="no2">02</div>
+</div>
+
+<!-- Australia -->
+<div class="minidiv3" 
+     data-single="https://www.cricket.com.au/" 
+     data-double="https://en.wikipedia.org/wiki/Cricket_Australia">
+  <img class="aus" src="aus.jpg">
+  <div class="no3">03</div>
+</div>
+
+            <div class="minidiv4" 
+            data-single="https://www.pcb.com.pk/"
+            data-double="cric.html">
+            <img class="pakisthan" src="pcb.jpg">
+            <div class="no4">04</div>
+        </div>
+
+
+          <div class="minidiv5" 
+          data-single="https://www.tigercricket.com.bd/"
+          data-double="cric.html">
+            <img class="bangla" src="bangladesh CB.jpg">
+            <div class="no5">05</div>
+            </div>
+
+
+          <div class="minidiv6" 
+          data-single="https://cricket.co.za/"
+          data-double="cric.html">
+            <img  class="SA" src="SA cricket.jpg">
+            <div class="no6">06</div>
+        </div>
+
+
+          <div class="minidiv7" 
+          data-single="//srilankacricket.lk/"
+          data-double="cric.html">
+            <img class="SL" src="sl.png">
+            <div class="no7">07</div>
+        </div>
+
+
+        
+          <div class="minidiv8"
+          data-single="https://www.nzc.nz/"
+          data-double="cric.html">
+             <img class="NZ" src="nz.webp">
+            <div class="no8">08</div>
+        </div>
+
+
+
+          <div class="minidiv9"
+           data-single=" https://www.windiescricket.com/"
+           data-double="cric.html">
+             <img class="WI" src="WI.png">
+            <div class="no9">09</div>
+        </div>
+
+
+
+          <div class="minidiv10" 
+          data-single=" https://acb.af/en-US"
+          data-double="html.css">
+             <img class="ACB" src="ACB.jpg">
+            <div class="no10">10</div>
+        </div>
+
+
+          <div class="minidiv11" 
+          data-single="https://www.zimcricket.org/"
+          data-double="html.css">
+             <img class="ZCB" src="ZCB.jpg">
+            <div class="no11">11</div>
+        </div>
+
+
+
+          <div class="minidiv12" 
+          data-single=" https://cricketireland.ie/"
+          data-double="html.css">
+             <img class="ICB" src="ICB.png">
+            <div class="no12">12</div>
+        </div>
+
+
+    </div>
+    </div>
+    
+ <script>
+window.onload = function () {
+  const divs = document.querySelectorAll("[data-single][data-double]");
+
+  divs.forEach(div => {
+    let clickCount = 0;
+    let timer;
+
+    div.addEventListener("click", () => {
+      clickCount++;
+
+      if (clickCount === 1) {
+        timer = setTimeout(() => {
+          // Single click
+          window.location.href = div.dataset.single;
+          clickCount = 0;
+        }, 250);
+      } else if (clickCount === 2) {
+        clearTimeout(timer);
+        // Double click
+        window.location.href = div.dataset.double;
+        clickCount = 0;
+      }
+    });
+  });
+};
+</script>
+
+</body>
+</html>

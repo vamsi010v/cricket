@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>cricket</title>
+    <link rel="stylesheet" href="cric.css">
+</head>
+<body class="bd">
+    <div class="maindiv"> 
+      <button id="11" class="bu1" onclick="window.location.href='cricketboards.html'" >cricket boards</button>
+      <button class="bu2"onclick="window.location.href='cricketerslist.html'"
+>GOAT criketers</button>
+      <button class="bu3" onclick="window.location.href='cricketerslist.html'" >records</button>
+      <button class="bu4" onclick="window.location.href='cricketerslist.html'">contact</button>
+      <button class="bu5" onclick="window.location.href='cricketerslist.html'">about</button>
+        <div class="ICP">
+          <div class="cricinfo">
+            <div class="crictext" id="text">
+               <script>
+                alert("are you a cricket lover...???")
+                confirm("are you sure..??")
+                alert("then answer this...")
+                 window.onload = function(){
+                  var vamsi = prompt("what's the hightest score of rohit sharma(easiest question if you are cricket fan...)");
+                  var vamsi1 = 264;
+                  if(parseInt(vamsi) === 264) {
+                    var proceed = confirm("you are welcome buddy..!!!")
+                  }else{
+                    alert("you are not allowed ...!!")
+                    location.reload();
+                  }
+                 };
+               
+                  fetch('cricketinformation.md')  // Replace with your actual file path
+               
+                     .then(response => response.text())
+                         .then(data => {
+                     const cleanedData = data.replace(/[*#]/g, '' );
+                    document.getElementById('text').textContent = cleanedData;
+
+                })
+                      .catch(error => {
+                        document.getElementById('text').textContent = 'Error loading file.';
+                  console.error('Error:', error);
+                });
+               </script>
+            </div>
+          </div>
+    </div>
+</body>
+</html>

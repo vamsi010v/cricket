@@ -1,0 +1,129 @@
+.bd{
+    background-color:#493545 ;
+}
+.maindiv{
+     background-color: #342631;
+     position: absolute;
+     width: 1500px;
+     height: 95vh;
+     top: 15px;
+     border-radius: 125px;
+    }
+.ICP{
+    background-color: #493545;
+    border-radius: 125px;
+    position: absolute;
+    top: 5px;
+    left: 100px;
+    box-shadow: 8px 7px 15px black;
+}
+.cricinfo{
+     background-color: #493545;
+    width: 175vh;
+    height: 540px;
+    border-radius: 25px;
+    position: absolute;
+    top: 130px;
+    left: 10px;
+    box-shadow: 8px 7px 15px black;
+}
+.crictext{
+      background-color: #997fa3;
+    width: 172vh;
+    height: 510px;
+    border-radius: 25px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    box-shadow: 8px 7px 15px black;
+    overflow: hidden;
+    overflow-y: scroll  ;
+    scrollbar-width: none;
+    white-space: pre-wrap;
+}
+.bu1{
+     background-color: #493545;
+    width: 20vh;
+    height: 50px;
+    border-radius: 25px;
+    position: absolute;
+    top: 40px;
+    left: 520px;
+    box-shadow: 8px 7px 15px black;
+    transition: transform 0.2s ease-in;
+    color: #997fa3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.bu1:hover{
+    transform: scale(1.13);
+    color: teal;
+}
+.bu2{
+       background-color: #493545;
+    width: 20vh;
+    height: 50px;
+    border-radius: 25px;
+    position: absolute;
+    top: 40px;
+    left: 250px;
+    box-shadow: 8px 7px 15px black;
+    transition: transform 0.2s ease-in;
+    color: #997fa3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.bu2:hover{
+    transform: scale(1.13);
+    color: teal;
+}
+.bu3{
+      background-color: #493545;
+    width: 20vh;
+    height: 50px;
+    border-radius: 25px;
+    position: absolute;
+    top: 40px;
+    left: 1252px;
+    box-shadow: 8px 7px 15px black;
+    transition: transform 0.2s ease-in;
+    color: #997fa3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.bu3:hover{
+    transform: scale(1.13);
+    color: teal;
+}
+.bu4{
+       background-color: #493545;
+    width: 20vh;
+    height: 50px;
+    border-radius: 25px;
+    position: absolute;
+    top: 40px;
+    left: 1002px;
+    box-shadow: 8px 7px 15px black;
+    transition: transform 0.2s ease-in;
+    color: #997fa3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.bu4:hover{
+    transform: scale(1.13);
+    color: teal;
+}
+.bu5{
+       background-color: #493545;
+    width: 20vh;
+    height: 50px;
+    border-radius: 25px;
+    position: absolute;
+    top: 40px;
+    left: 750px;
+    box-shadow: 8px 7px 15px black;
+    transition: transform 0.2s ease-in;
+    color: #997fa3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+}
+.bu5:hover{
+   transform: scale(1.13);
+   color: teal;
+}

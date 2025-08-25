@@ -1,0 +1,535 @@
+.bd1{
+     background-color:#493545 ;
+}
+.divmain{
+    background-color: #342631;
+     position: absolute;
+     width: 1500px;
+     height: 95vh;
+     top: 15px;
+     border-radius: 125px;
+}
+.divhead{
+    background-color: #493545;
+    width: 150vh;
+    height: 17vh;
+    position: absolute;
+    top: 10px;
+    left: 200px;
+    border-radius: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #342631;
+    box-shadow: 8px 7px 6px black;
+}
+.cricsdiv{
+     background-color: #493545;
+     position: absolute;
+     width: 1400px;
+     height: 70vh;
+     top: 150px;
+     border-radius: 25px;
+     left: 50px;
+     border-bottom-left-radius: 125px;
+     border-bottom-right-radius: 125px;
+     box-shadow: 7px 6px 4px 3px black;
+     overflow-y: scroll;
+     scrollbar-width: none;
+}
+.minidiv1{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv1:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+    opacity: 0.4;
+}
+.minidiv2{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 10px;
+    left: 235px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv2:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv3{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 10px;
+    left: 460px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv3:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv4{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 10px;
+    left: 680px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv4:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv5{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 10px;
+    left: 910px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv5:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv6{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 10px;
+    left: 1150px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv6:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv7{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 270px;
+    left:15px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+    border-bottom-left-radius: 75px;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv7:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+    border-bottom-left-radius: 125px;
+     opacity: 0.4;
+}
+.minidiv8{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 270px;
+    left: 240px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv8:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv9{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 270px;
+    left: 470px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv9:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv10{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 270px;
+    left: 700px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+
+}
+.minidiv10:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+}
+.minidiv11{
+    background-color:#342631;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 270px;
+    left: 930px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+     box-shadow: 8px 7px 6px black;
+}
+.minidiv11:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+     opacity: 0.4;
+     padding: 1px;
+}
+.minidiv12{
+    background-color:#2c773b;
+    width: 30vh;
+    height: 30vh;
+    position: absolute;
+    top: 270px;
+    left: 1160px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+    transition: transform 25ms ease-in;
+    border-bottom-right-radius: 75px;
+    box-shadow: 8px 7px 6px black;
+}
+.minidiv12:hover{
+    transform: scale(1.02);
+    cursor: pointer;
+    border-bottom-right-radius: 125px;
+     opacity: 0.4;
+}
+.saching{
+    overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px;
+}
+.no1{
+    background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.don{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px;
+}
+.no2{
+     background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.kallis{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px;
+}
+.no3{
+     background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.murali{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px;
+}
+.no4{
+       background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.warne{
+    overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+}
+.no5{
+     background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.virat{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+}
+.no6{
+     background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.wasim{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+     border-bottom-left-radius: 75px;
+}
+.wasim:hover{
+    border-bottom-left-radius: 125px;
+}
+.no7{
+     background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.kumar{
+      overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+}
+.no8{
+   background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.lara{
+      overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+}
+.no9{
+    background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.ponting{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+}
+.no10{
+      background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.rahul{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+}
+.no11{
+       background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
+.AB{
+     overflow: hidden;
+    border-radius: 25px;
+    width: 29vh;
+    height: 30vh;
+    position: absolute;
+    left: 3px; 
+    border-bottom-right-radius: 75px;
+}
+.AB:hover{
+    border-bottom-right-radius: 125px;
+}
+.no12{
+      background-color: #342631;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+     box-shadow: 8px 7px 6px black;
+}
